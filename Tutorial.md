@@ -41,3 +41,12 @@ face separate. Density can only be used when Emit From is "Face".
 
 *Note*: Using densities makes the addon somewhat slower.  
 
+![](images/addon_options_patchiness.png)
+
+**Noise Type**: Controls the generation algorithm used. The default, **Even**, simply spaces particles evenly while 
+trying to keep space around each particle. The alternative **Patchy** deliberately clumps particles together,
+ still trying to keep some minimal space around each particle. 
+ 
+**Patchiness**: Controls the amount of clumping when Noise Type Patchy is selected.
+
+![](images/patchiness.png)
