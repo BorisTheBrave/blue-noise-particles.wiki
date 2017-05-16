@@ -18,3 +18,11 @@ The addon can also evenly distribute less particles than there are faces - Blend
 Using the density option, you can control where particles appear more tightly.
 
 ![](images/density_demo.png)
+
+You can fill volumes with particles as well. None of these balls overlap, thanks to the addon.
+
+![](images/volume.png)
+
+Using the "Patchy" noise type, you can encourage the the particles to clump together.
+
+![](images/patchiness.png)
